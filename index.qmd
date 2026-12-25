@@ -31,7 +31,7 @@ page-layout: custom
 
 ### Undergraduate research assistants
 
-We are looking for undergraduate research assistants to join the lab in Spring 2027! Research assistants help run studies, conduct literature reviews, code and manage data, and take part in lab meetings. If you are interested in gaining research experience and seeing how social psychology research is done from the inside, we would love to hear from you.
+We are looking for undergraduate research assistants to join the lab in Spring 2027! Research assistants help run studies, conduct literature reviews, code and manage data, and take part in lab meetings. If you are interested in gaining research experience and seeing how social psychology research is done from the inside, please email us your CV and transcript, along with a brief explanation of why you'd like to join the lab. No prior research experience is needed.
 
 [Contact](mailto:mkezer@bilkent.edu.tr){.more-link}
 :::
