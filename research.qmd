@@ -14,13 +14,13 @@ How do we infer others' traits and mental states such as their thoughts and feel
 
 ## Interpersonal Understanding
 
-What happens when we try to see the world through someone else’s eyes? We study when and why people take others’ perspectives, how well they succeed, and how doing so shapes downstream outcomes such as moral judgments and prosocial behavior. We are also interested in the limits of perspective taking and in ways to help people understand one another better.
+What happens when we try to see the world through someone else’s eyes? We study when and why people take others’ perspectives, how well they succeed, and how doing so shapes outcomes such as moral judgments and prosocial behavior. We are also interested in the limits of perspective taking and in finding ways to help people understand one another better.
 
 :::
 
 ::: {.note-box}
 
-**Communication modalities & AI.** Much of social life now happens over video calls, text, and increasingly in conversation with large language models. We examine how these channels change the cues available about others, how AI systems judge people and how people judge AI, and what this means for empathy, fairness, moral judgment, and trust.
+**AI & Communication modalities** Much of social life now happens over video calls, over text, and increasingly in conversation with large language models. We examine how these technologies shape the way people perceive, understand, and relate to one another, how AI systems judge people and how people judge AI, and what using these technologies means for people's social lives and well-being.
 
 :::
 
