@@ -26,6 +26,6 @@ What happens when we try to see the world through someone else’s eyes? We stud
 
 ::: {.note-box}
 
-**Methods.** We run studies both in person and online, using experimental, dyadic, and round-robin designs. Our work draws on the empathic accuracy paradigm and on frameworks such as the lens model and the Realistic Accuracy Model. We analyze our data with the Social Relations Model, the Social Accuracy Model, response surface analysis, and multilevel modeling, and we use computational methods, including large language models, as research tools. We are committed to open science: preregistration, open materials, and open data where possible.
+**Methods.** We use a range of methods to study how people perceive and understand one another, both in person and online. Our studies include experimental, correlational, and longitudinal designs as well as dyadic and round-robin designs in which people perceive and interact with each other. We analyze our data using approaches ranging from multilevel modeling to more specialized techniques such as response surface analysis, the Social Relations Model, and the Social Accuracy Model. We also use computational methods including large language models. We are committed to open science practices such as preregistration, open materials, and open data where possible.
 
 :::
